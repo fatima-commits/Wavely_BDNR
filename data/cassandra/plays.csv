@@ -1,0 +1,450 @@
+user_id,first_name,last_name,session_id,item_in_session,played_at,artist_id,artist_name,song_title,song_length
+1,Fernanda,López,157,0,2026-10-23T19:50:00,1,Bad Bunny,Tití Me Preguntó,243.0
+1,Fernanda,López,157,1,2026-10-23T19:54:03,6,Taylor Swift,Anti-Hero,200.0
+1,Fernanda,López,157,5,2026-10-23T19:58:44,6,Taylor Swift,Cruel Summer,178.0
+1,Fernanda,López,157,6,2026-10-23T20:01:42,5,Coldplay,Viva la Vida,242.0
+1,Fernanda,López,157,7,2026-10-23T20:05:44,6,Taylor Swift,Anti-Hero,200.0
+1,Fernanda,López,157,8,2026-10-23T20:09:04,11,Dua Lipa,Levitating,203.0
+1,Fernanda,López,112,2,2026-10-07T18:45:35,6,Taylor Swift,Cruel Summer,178.0
+1,Fernanda,López,112,3,2026-10-07T18:48:33,11,Dua Lipa,Levitating,203.0
+1,Fernanda,López,112,4,2026-10-07T18:51:56,7,Peso Pluma,Tulum,203.0
+1,Fernanda,López,112,5,2026-10-07T18:55:19,11,Dua Lipa,Levitating,203.0
+1,Fernanda,López,112,6,2026-10-07T18:58:42,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+1,Fernanda,López,240,0,2026-10-22T21:35:00,1,Bad Bunny,La Noche de Anoche,203.0
+1,Fernanda,López,240,1,2026-10-22T21:38:23,6,Taylor Swift,Anti-Hero,200.0
+1,Fernanda,López,240,2,2026-10-22T21:41:43,3,J Balvin,Un Día,230.0
+1,Fernanda,López,240,3,2026-10-22T21:45:33,11,Dua Lipa,Levitating,203.0
+1,Fernanda,López,240,4,2026-10-22T21:48:56,11,Dua Lipa,Levitating,203.0
+1,Fernanda,López,225,0,2026-10-21T12:10:00,1,Bad Bunny,Tití Me Preguntó,243.0
+1,Fernanda,López,225,1,2026-10-21T12:14:03,6,Taylor Swift,Cruel Summer,178.0
+1,Fernanda,López,225,2,2026-10-21T12:17:01,5,Coldplay,Viva la Vida,242.0
+1,Fernanda,López,225,3,2026-10-21T12:21:03,6,Taylor Swift,Anti-Hero,200.0
+1,Fernanda,López,225,4,2026-10-21T12:24:23,1,Bad Bunny,Me Porto Bonito,178.0
+1,Fernanda,López,225,5,2026-10-21T12:27:21,6,Taylor Swift,Cruel Summer,178.0
+1,Fernanda,López,225,6,2026-10-21T12:30:19,1,Bad Bunny,Tití Me Preguntó,243.0
+1,Fernanda,López,225,7,2026-10-21T12:34:22,3,J Balvin,Sigue,191.0
+1,Fernanda,López,214,0,2026-10-26T20:11:00,11,Dua Lipa,Levitating,203.0
+1,Fernanda,López,214,1,2026-10-26T20:14:23,6,Taylor Swift,Cruel Summer,178.0
+1,Fernanda,López,214,2,2026-10-26T20:17:21,1,Bad Bunny,La Noche de Anoche,203.0
+1,Fernanda,López,214,3,2026-10-26T20:20:44,1,Bad Bunny,Tití Me Preguntó,243.0
+1,Fernanda,López,214,4,2026-10-26T20:24:47,6,Taylor Swift,End Game,244.0
+1,Fernanda,López,214,5,2026-10-26T20:28:51,3,J Balvin,Sigue,191.0
+1,Fernanda,López,214,6,2026-10-26T20:32:02,1,Bad Bunny,Tití Me Preguntó,243.0
+1,Fernanda,López,214,7,2026-10-26T20:36:05,10,Feid,Classy 101,200.0
+1,Fernanda,López,171,2,2026-10-21T16:25:53,11,Dua Lipa,Levitating,203.0
+1,Fernanda,López,171,3,2026-10-21T16:29:16,1,Bad Bunny,La Noche de Anoche,203.0
+1,Fernanda,López,171,5,2026-10-21T16:33:11,6,Taylor Swift,Cruel Summer,178.0
+1,Fernanda,López,171,6,2026-10-21T16:36:09,11,Dua Lipa,Levitating,203.0
+1,Fernanda,López,171,7,2026-10-21T16:39:32,6,Taylor Swift,Anti-Hero,200.0
+1,Fernanda,López,171,8,2026-10-21T16:42:52,11,Dua Lipa,Levitating,203.0
+2,Diego,Ramírez,152,0,2026-10-22T16:35:00,10,Feid,Classy 101,200.0
+2,Diego,Ramírez,152,1,2026-10-22T16:38:20,3,J Balvin,Mi Gente,189.0
+2,Diego,Ramírez,152,2,2026-10-22T16:41:29,5,Coldplay,Yellow,266.0
+2,Diego,Ramírez,152,3,2026-10-22T16:45:55,11,Dua Lipa,Levitating,203.0
+2,Diego,Ramírez,152,4,2026-10-22T16:49:18,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+2,Diego,Ramírez,152,5,2026-10-22T16:52:03,11,Dua Lipa,Levitating,203.0
+2,Diego,Ramírez,152,6,2026-10-22T16:55:26,13,Grupo Frontera,Un x100to,194.0
+2,Diego,Ramírez,152,7,2026-10-22T16:58:40,8,Natanael Cano,AMG,196.0
+2,Diego,Ramírez,152,8,2026-10-22T17:01:56,3,J Balvin,Un Día,230.0
+2,Diego,Ramírez,379,0,2026-10-13T19:09:00,6,Taylor Swift,Cruel Summer,178.0
+2,Diego,Ramírez,379,1,2026-10-13T19:11:58,1,Bad Bunny,Me Porto Bonito,178.0
+2,Diego,Ramírez,379,2,2026-10-13T19:14:56,10,Feid,Classy 101,200.0
+2,Diego,Ramírez,379,3,2026-10-13T19:18:16,10,Feid,Classy 101,200.0
+2,Diego,Ramírez,379,4,2026-10-13T19:21:36,7,Peso Pluma,Tulum,203.0
+2,Diego,Ramírez,379,5,2026-10-13T19:24:59,6,Taylor Swift,Cruel Summer,178.0
+2,Diego,Ramírez,144,0,2026-10-24T16:51:00,11,Dua Lipa,Levitating,203.0
+2,Diego,Ramírez,144,1,2026-10-24T16:54:23,1,Bad Bunny,Tití Me Preguntó,243.0
+2,Diego,Ramírez,144,2,2026-10-24T16:58:26,6,Taylor Swift,Anti-Hero,200.0
+2,Diego,Ramírez,144,3,2026-10-24T17:01:46,3,J Balvin,Un Día,230.0
+2,Diego,Ramírez,144,4,2026-10-24T17:05:36,6,Taylor Swift,Anti-Hero,200.0
+2,Diego,Ramírez,144,5,2026-10-24T17:08:56,13,Grupo Frontera,Un x100to,194.0
+2,Diego,Ramírez,144,6,2026-10-24T17:12:10,6,Taylor Swift,End Game,244.0
+2,Diego,Ramírez,144,7,2026-10-24T17:16:14,8,Natanael Cano,AMG,196.0
+2,Diego,Ramírez,144,8,2026-10-24T17:19:30,10,Feid,Classy 101,200.0
+2,Diego,Ramírez,316,0,2026-10-09T20:53:00,13,Grupo Frontera,Un x100to,194.0
+2,Diego,Ramírez,316,1,2026-10-09T20:56:14,1,Bad Bunny,Me Porto Bonito,178.0
+2,Diego,Ramírez,316,3,2026-10-09T20:59:19,3,J Balvin,Sigue,191.0
+2,Diego,Ramírez,316,4,2026-10-09T21:02:30,3,J Balvin,Un Día,230.0
+2,Diego,Ramírez,316,5,2026-10-09T21:06:20,1,Bad Bunny,La Noche de Anoche,203.0
+2,Diego,Ramírez,316,6,2026-10-09T21:09:43,4,Rosalía,Malamente,150.0
+2,Diego,Ramírez,316,7,2026-10-09T21:12:13,5,Coldplay,Fireworks,221.0
+2,Diego,Ramírez,116,0,2026-10-24T19:07:00,1,Bad Bunny,La Noche de Anoche,203.0
+2,Diego,Ramírez,116,1,2026-10-24T19:10:23,5,Coldplay,Viva la Vida,242.0
+2,Diego,Ramírez,116,2,2026-10-24T19:14:25,6,Taylor Swift,Anti-Hero,200.0
+2,Diego,Ramírez,116,3,2026-10-24T19:17:45,5,Coldplay,Viva la Vida,242.0
+2,Diego,Ramírez,116,4,2026-10-24T19:21:47,1,Bad Bunny,La Noche de Anoche,203.0
+2,Diego,Ramírez,116,5,2026-10-24T19:25:10,14,Shakira,Hips Don't Lie,218.0
+2,Diego,Ramírez,115,0,2026-10-04T20:36:00,6,Taylor Swift,Cruel Summer,178.0
+2,Diego,Ramírez,115,1,2026-10-04T20:38:58,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+2,Diego,Ramírez,115,3,2026-10-04T20:42:11,6,Taylor Swift,End Game,244.0
+2,Diego,Ramírez,115,4,2026-10-04T20:46:15,3,J Balvin,Mi Gente,189.0
+3,Valeria,Torres,338,0,2026-10-11T09:47:00,4,Rosalía,Malamente,150.0
+3,Valeria,Torres,338,1,2026-10-11T09:49:30,2,Karol G,TQG,198.0
+3,Valeria,Torres,338,2,2026-10-11T09:52:48,2,Karol G,Provenza,210.0
+3,Valeria,Torres,338,3,2026-10-11T09:56:18,7,Peso Pluma,PRC,184.0
+3,Valeria,Torres,338,4,2026-10-11T09:59:22,1,Bad Bunny,Tití Me Preguntó,243.0
+3,Valeria,Torres,338,5,2026-10-11T10:03:25,1,Bad Bunny,Tití Me Preguntó,243.0
+3,Valeria,Torres,338,6,2026-10-11T10:07:28,1,Bad Bunny,Me Porto Bonito,178.0
+3,Valeria,Torres,338,7,2026-10-11T10:10:26,1,Bad Bunny,La Noche de Anoche,203.0
+3,Valeria,Torres,338,8,2026-10-11T10:13:49,2,Karol G,TQG,198.0
+3,Valeria,Torres,147,1,2026-10-11T10:03:09,1,Bad Bunny,Tití Me Preguntó,243.0
+3,Valeria,Torres,147,4,2026-10-11T10:08:07,1,Bad Bunny,Me Porto Bonito,178.0
+3,Valeria,Torres,147,5,2026-10-11T10:11:05,2,Karol G,TQG,198.0
+3,Valeria,Torres,147,6,2026-10-11T10:14:23,2,Karol G,TQG,198.0
+3,Valeria,Torres,211,0,2026-10-20T08:39:00,2,Karol G,TQG,198.0
+3,Valeria,Torres,211,1,2026-10-20T08:42:18,1,Bad Bunny,Tití Me Preguntó,243.0
+3,Valeria,Torres,211,2,2026-10-20T08:46:21,1,Bad Bunny,Tití Me Preguntó,243.0
+3,Valeria,Torres,211,3,2026-10-20T08:50:24,2,Karol G,TQG,198.0
+3,Valeria,Torres,211,4,2026-10-20T08:53:42,2,Karol G,Provenza,210.0
+3,Valeria,Torres,219,0,2026-10-15T09:43:00,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+3,Valeria,Torres,219,1,2026-10-15T09:45:45,2,Karol G,TQG,198.0
+3,Valeria,Torres,219,2,2026-10-15T09:49:03,1,Bad Bunny,Me Porto Bonito,178.0
+3,Valeria,Torres,219,4,2026-10-15T09:52:25,2,Karol G,Provenza,210.0
+3,Valeria,Torres,219,5,2026-10-15T09:55:55,2,Karol G,Provenza,210.0
+3,Valeria,Torres,358,0,2026-10-09T16:34:00,1,Bad Bunny,Tití Me Preguntó,243.0
+3,Valeria,Torres,358,1,2026-10-09T16:38:03,5,Coldplay,Fireworks,221.0
+3,Valeria,Torres,358,2,2026-10-09T16:41:44,1,Bad Bunny,Tití Me Preguntó,243.0
+3,Valeria,Torres,358,3,2026-10-09T16:45:47,2,Karol G,Provenza,210.0
+3,Valeria,Torres,358,4,2026-10-09T16:49:17,2,Karol G,Provenza,210.0
+3,Valeria,Torres,358,5,2026-10-09T16:52:47,2,Karol G,Provenza,210.0
+3,Valeria,Torres,358,6,2026-10-09T16:56:17,2,Karol G,TQG,198.0
+3,Valeria,Torres,358,7,2026-10-09T16:59:35,2,Karol G,TQG,198.0
+3,Valeria,Torres,113,0,2026-10-22T09:54:00,2,Karol G,TQG,198.0
+3,Valeria,Torres,113,1,2026-10-22T09:57:18,10,Feid,Classy 101,200.0
+3,Valeria,Torres,113,2,2026-10-22T10:00:38,2,Karol G,Provenza,210.0
+3,Valeria,Torres,113,3,2026-10-22T10:04:08,2,Karol G,TQG,198.0
+3,Valeria,Torres,113,4,2026-10-22T10:07:26,1,Bad Bunny,Tití Me Preguntó,243.0
+4,Andrés,Hernández,201,0,2026-10-24T15:45:00,14,Shakira,Hips Don't Lie,218.0
+4,Andrés,Hernández,201,1,2026-10-24T15:48:38,3,J Balvin,Un Día,230.0
+4,Andrés,Hernández,201,2,2026-10-24T15:52:28,12,Ed Sheeran,Shape of You,233.0
+4,Andrés,Hernández,201,3,2026-10-24T15:56:21,1,Bad Bunny,La Noche de Anoche,203.0
+4,Andrés,Hernández,201,4,2026-10-24T15:59:44,12,Ed Sheeran,Shape of You,233.0
+4,Andrés,Hernández,201,5,2026-10-24T16:03:37,3,J Balvin,Un Día,230.0
+4,Andrés,Hernández,201,7,2026-10-24T16:07:48,4,Rosalía,Malamente,150.0
+4,Andrés,Hernández,392,0,2026-10-03T21:21:00,8,Natanael Cano,AMG,196.0
+4,Andrés,Hernández,392,1,2026-10-03T21:24:16,11,Dua Lipa,Levitating,203.0
+4,Andrés,Hernández,392,2,2026-10-03T21:27:39,13,Grupo Frontera,Un x100to,194.0
+4,Andrés,Hernández,392,3,2026-10-03T21:30:53,7,Peso Pluma,PRC,184.0
+4,Andrés,Hernández,392,4,2026-10-03T21:33:57,6,Taylor Swift,Cruel Summer,178.0
+4,Andrés,Hernández,392,5,2026-10-03T21:36:55,4,Rosalía,Malamente,150.0
+4,Andrés,Hernández,392,6,2026-10-03T21:39:25,4,Rosalía,Malamente,150.0
+4,Andrés,Hernández,392,7,2026-10-03T21:41:55,8,Natanael Cano,AMG,196.0
+4,Andrés,Hernández,392,8,2026-10-03T21:45:11,7,Peso Pluma,Tulum,203.0
+4,Andrés,Hernández,314,0,2026-10-08T16:26:00,2,Karol G,Provenza,210.0
+4,Andrés,Hernández,314,1,2026-10-08T16:29:30,6,Taylor Swift,Anti-Hero,200.0
+4,Andrés,Hernández,314,3,2026-10-08T16:33:24,6,Taylor Swift,End Game,244.0
+4,Andrés,Hernández,314,4,2026-10-08T16:37:28,6,Taylor Swift,End Game,244.0
+4,Andrés,Hernández,314,6,2026-10-08T16:41:59,7,Peso Pluma,PRC,184.0
+4,Andrés,Hernández,314,7,2026-10-08T16:45:03,7,Peso Pluma,Lady Gaga,213.0
+4,Andrés,Hernández,314,8,2026-10-08T16:48:36,6,Taylor Swift,Anti-Hero,200.0
+4,Andrés,Hernández,212,0,2026-10-04T11:24:00,7,Peso Pluma,PRC,184.0
+4,Andrés,Hernández,212,1,2026-10-04T11:27:04,14,Shakira,Hips Don't Lie,218.0
+4,Andrés,Hernández,212,2,2026-10-04T11:30:42,14,Shakira,Hips Don't Lie,218.0
+4,Andrés,Hernández,212,3,2026-10-04T11:34:20,5,Coldplay,Fireworks,221.0
+4,Andrés,Hernández,212,4,2026-10-04T11:38:01,7,Peso Pluma,PRC,184.0
+4,Andrés,Hernández,212,5,2026-10-04T11:41:05,7,Peso Pluma,Tulum,203.0
+4,Andrés,Hernández,212,6,2026-10-04T11:44:28,7,Peso Pluma,Lady Gaga,213.0
+4,Andrés,Hernández,212,7,2026-10-04T11:48:01,14,Shakira,Hips Don't Lie,218.0
+4,Andrés,Hernández,212,8,2026-10-04T11:51:39,1,Bad Bunny,La Noche de Anoche,203.0
+4,Andrés,Hernández,329,0,2026-10-21T08:19:00,7,Peso Pluma,Tulum,203.0
+4,Andrés,Hernández,329,1,2026-10-21T08:22:23,7,Peso Pluma,PRC,184.0
+4,Andrés,Hernández,329,3,2026-10-21T08:26:06,7,Peso Pluma,Tulum,203.0
+4,Andrés,Hernández,329,4,2026-10-21T08:29:29,2,Karol G,Provenza,210.0
+4,Andrés,Hernández,329,5,2026-10-21T08:32:59,11,Dua Lipa,Levitating,203.0
+4,Andrés,Hernández,329,6,2026-10-21T08:36:22,8,Natanael Cano,AMG,196.0
+4,Andrés,Hernández,242,0,2026-10-28T18:46:00,5,Coldplay,Yellow,266.0
+4,Andrés,Hernández,242,1,2026-10-28T18:50:26,1,Bad Bunny,Tití Me Preguntó,243.0
+4,Andrés,Hernández,242,2,2026-10-28T18:54:29,7,Peso Pluma,Tulum,203.0
+4,Andrés,Hernández,242,3,2026-10-28T18:57:52,5,Coldplay,Viva la Vida,242.0
+4,Andrés,Hernández,242,5,2026-10-28T19:02:13,5,Coldplay,Fireworks,221.0
+4,Andrés,Hernández,242,6,2026-10-28T19:05:54,5,Coldplay,Fireworks,221.0
+4,Andrés,Hernández,242,7,2026-10-28T19:09:35,6,Taylor Swift,End Game,244.0
+5,Sofía,Martínez,103,0,2026-10-04T18:55:00,7,Peso Pluma,Tulum,203.0
+5,Sofía,Martínez,103,2,2026-10-04T18:58:44,3,J Balvin,Mi Gente,189.0
+5,Sofía,Martínez,103,3,2026-10-04T19:01:53,13,Grupo Frontera,Un x100to,194.0
+5,Sofía,Martínez,103,4,2026-10-04T19:05:07,12,Ed Sheeran,Shape of You,233.0
+5,Sofía,Martínez,181,0,2026-10-15T16:14:00,14,Shakira,Hips Don't Lie,218.0
+5,Sofía,Martínez,181,2,2026-10-15T16:18:13,6,Taylor Swift,Cruel Summer,178.0
+5,Sofía,Martínez,181,5,2026-10-15T16:21:43,5,Coldplay,Viva la Vida,242.0
+5,Sofía,Martínez,181,6,2026-10-15T16:25:45,5,Coldplay,Fireworks,221.0
+5,Sofía,Martínez,181,7,2026-10-15T16:29:26,5,Coldplay,Fireworks,221.0
+5,Sofía,Martínez,181,8,2026-10-15T16:33:07,1,Bad Bunny,La Noche de Anoche,203.0
+5,Sofía,Martínez,390,0,2026-10-21T20:35:00,3,J Balvin,Sigue,191.0
+5,Sofía,Martínez,390,1,2026-10-21T20:38:11,6,Taylor Swift,Anti-Hero,200.0
+5,Sofía,Martínez,390,2,2026-10-21T20:41:31,6,Taylor Swift,Cruel Summer,178.0
+5,Sofía,Martínez,390,3,2026-10-21T20:44:29,3,J Balvin,Un Día,230.0
+5,Sofía,Martínez,390,4,2026-10-21T20:48:19,13,Grupo Frontera,Un x100to,194.0
+5,Sofía,Martínez,390,5,2026-10-21T20:51:33,1,Bad Bunny,La Noche de Anoche,203.0
+5,Sofía,Martínez,274,0,2026-10-12T20:08:00,5,Coldplay,Yellow,266.0
+5,Sofía,Martínez,274,1,2026-10-12T20:12:26,6,Taylor Swift,Cruel Summer,178.0
+5,Sofía,Martínez,274,2,2026-10-12T20:15:24,10,Feid,Classy 101,200.0
+5,Sofía,Martínez,274,3,2026-10-12T20:18:44,1,Bad Bunny,Me Porto Bonito,178.0
+5,Sofía,Martínez,274,5,2026-10-12T20:22:19,14,Shakira,Hips Don't Lie,218.0
+5,Sofía,Martínez,274,6,2026-10-12T20:25:57,7,Peso Pluma,Tulum,203.0
+5,Sofía,Martínez,274,7,2026-10-12T20:29:20,10,Feid,Classy 101,200.0
+5,Sofía,Martínez,274,8,2026-10-12T20:32:40,6,Taylor Swift,Cruel Summer,178.0
+5,Sofía,Martínez,377,1,2026-10-25T21:39:22,7,Peso Pluma,Lady Gaga,213.0
+5,Sofía,Martínez,377,2,2026-10-25T21:42:55,8,Natanael Cano,AMG,196.0
+5,Sofía,Martínez,377,3,2026-10-25T21:46:11,3,J Balvin,Un Día,230.0
+5,Sofía,Martínez,377,4,2026-10-25T21:50:01,3,J Balvin,Un Día,230.0
+5,Sofía,Martínez,377,5,2026-10-25T21:53:51,13,Grupo Frontera,Un x100to,194.0
+5,Sofía,Martínez,377,6,2026-10-25T21:57:05,6,Taylor Swift,Cruel Summer,178.0
+5,Sofía,Martínez,377,7,2026-10-25T22:00:03,7,Peso Pluma,PRC,184.0
+5,Sofía,Martínez,377,8,2026-10-25T22:03:07,5,Coldplay,Viva la Vida,242.0
+5,Sofía,Martínez,179,0,2026-10-02T10:10:00,13,Grupo Frontera,Un x100to,194.0
+5,Sofía,Martínez,179,1,2026-10-02T10:13:14,11,Dua Lipa,Levitating,203.0
+5,Sofía,Martínez,179,2,2026-10-02T10:16:37,2,Karol G,TQG,198.0
+5,Sofía,Martínez,179,8,2026-10-02T10:22:18,6,Taylor Swift,Anti-Hero,200.0
+6,Emiliano,García,210,0,2026-10-25T17:48:00,5,Coldplay,Viva la Vida,242.0
+6,Emiliano,García,210,1,2026-10-25T17:52:02,8,Natanael Cano,AMG,196.0
+6,Emiliano,García,210,2,2026-10-25T17:55:18,3,J Balvin,Un Día,230.0
+6,Emiliano,García,210,3,2026-10-25T17:59:08,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+6,Emiliano,García,210,4,2026-10-25T18:01:53,1,Bad Bunny,Me Porto Bonito,178.0
+6,Emiliano,García,210,5,2026-10-25T18:04:51,6,Taylor Swift,End Game,244.0
+6,Emiliano,García,210,7,2026-10-25T18:09:05,12,Ed Sheeran,Shape of You,233.0
+6,Emiliano,García,210,8,2026-10-25T18:12:58,3,J Balvin,Mi Gente,189.0
+6,Emiliano,García,272,0,2026-10-15T20:36:00,11,Dua Lipa,Levitating,203.0
+6,Emiliano,García,272,2,2026-10-15T20:39:49,13,Grupo Frontera,Un x100to,194.0
+6,Emiliano,García,272,3,2026-10-15T20:43:03,3,J Balvin,Sigue,191.0
+6,Emiliano,García,272,4,2026-10-15T20:46:14,12,Ed Sheeran,Shape of You,233.0
+6,Emiliano,García,272,5,2026-10-15T20:50:07,7,Peso Pluma,Tulum,203.0
+6,Emiliano,García,393,0,2026-10-13T14:49:00,1,Bad Bunny,Me Porto Bonito,178.0
+6,Emiliano,García,393,1,2026-10-13T14:51:58,13,Grupo Frontera,Un x100to,194.0
+6,Emiliano,García,393,2,2026-10-13T14:55:12,6,Taylor Swift,Anti-Hero,200.0
+6,Emiliano,García,393,3,2026-10-13T14:58:32,14,Shakira,Hips Don't Lie,218.0
+6,Emiliano,García,393,4,2026-10-13T15:02:10,3,J Balvin,Un Día,230.0
+6,Emiliano,García,393,5,2026-10-13T15:06:00,3,J Balvin,Un Día,230.0
+6,Emiliano,García,393,6,2026-10-13T15:09:50,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+6,Emiliano,García,387,0,2026-10-13T10:38:00,6,Taylor Swift,Anti-Hero,200.0
+6,Emiliano,García,387,1,2026-10-13T10:41:20,3,J Balvin,Un Día,230.0
+6,Emiliano,García,387,2,2026-10-13T10:45:10,3,J Balvin,Mi Gente,189.0
+6,Emiliano,García,387,3,2026-10-13T10:48:19,13,Grupo Frontera,Un x100to,194.0
+6,Emiliano,García,294,0,2026-10-06T11:21:00,3,J Balvin,Un Día,230.0
+6,Emiliano,García,294,1,2026-10-06T11:24:50,1,Bad Bunny,La Noche de Anoche,203.0
+6,Emiliano,García,294,2,2026-10-06T11:28:13,3,J Balvin,Mi Gente,189.0
+6,Emiliano,García,294,3,2026-10-06T11:31:22,8,Natanael Cano,AMG,196.0
+6,Emiliano,García,294,4,2026-10-06T11:34:38,5,Coldplay,Fireworks,221.0
+6,Emiliano,García,294,5,2026-10-06T11:38:19,4,Rosalía,Malamente,150.0
+6,Emiliano,García,294,6,2026-10-06T11:40:49,2,Karol G,Provenza,210.0
+6,Emiliano,García,294,7,2026-10-06T11:44:19,7,Peso Pluma,Tulum,203.0
+6,Emiliano,García,149,0,2026-10-08T15:39:00,6,Taylor Swift,End Game,244.0
+6,Emiliano,García,149,1,2026-10-08T15:43:04,11,Dua Lipa,Levitating,203.0
+6,Emiliano,García,149,2,2026-10-08T15:46:27,14,Shakira,Hips Don't Lie,218.0
+6,Emiliano,García,149,3,2026-10-08T15:50:05,6,Taylor Swift,End Game,244.0
+6,Emiliano,García,149,4,2026-10-08T15:54:09,12,Ed Sheeran,Shape of You,233.0
+6,Emiliano,García,149,5,2026-10-08T15:58:02,2,Karol G,TQG,198.0
+7,Regina,Flores,283,0,2026-10-10T14:00:00,5,Coldplay,Viva la Vida,242.0
+7,Regina,Flores,283,1,2026-10-10T14:04:02,13,Grupo Frontera,Un x100to,194.0
+7,Regina,Flores,283,2,2026-10-10T14:07:16,12,Ed Sheeran,Shape of You,233.0
+7,Regina,Flores,283,3,2026-10-10T14:11:09,12,Ed Sheeran,Shape of You,233.0
+7,Regina,Flores,283,5,2026-10-10T14:15:31,7,Peso Pluma,Lady Gaga,213.0
+7,Regina,Flores,283,6,2026-10-10T14:19:04,13,Grupo Frontera,Un x100to,194.0
+7,Regina,Flores,283,8,2026-10-10T14:22:44,7,Peso Pluma,Tulum,203.0
+7,Regina,Flores,276,0,2026-10-27T18:11:00,11,Dua Lipa,Levitating,203.0
+7,Regina,Flores,276,1,2026-10-27T18:14:23,13,Grupo Frontera,Un x100to,194.0
+7,Regina,Flores,276,2,2026-10-27T18:17:37,1,Bad Bunny,Me Porto Bonito,178.0
+7,Regina,Flores,276,3,2026-10-27T18:20:35,2,Karol G,TQG,198.0
+7,Regina,Flores,276,4,2026-10-27T18:23:53,7,Peso Pluma,PRC,184.0
+7,Regina,Flores,276,5,2026-10-27T18:26:57,5,Coldplay,Yellow,266.0
+7,Regina,Flores,276,6,2026-10-27T18:31:23,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+7,Regina,Flores,235,0,2026-10-09T09:51:00,6,Taylor Swift,Anti-Hero,200.0
+7,Regina,Flores,235,1,2026-10-09T09:54:20,6,Taylor Swift,Anti-Hero,200.0
+7,Regina,Flores,235,2,2026-10-09T09:57:40,4,Rosalía,Malamente,150.0
+7,Regina,Flores,235,3,2026-10-09T10:00:10,12,Ed Sheeran,Shape of You,233.0
+7,Regina,Flores,235,6,2026-10-09T10:04:44,7,Peso Pluma,PRC,184.0
+7,Regina,Flores,122,0,2026-10-23T14:10:00,1,Bad Bunny,Me Porto Bonito,178.0
+7,Regina,Flores,122,1,2026-10-23T14:12:58,5,Coldplay,Fireworks,221.0
+7,Regina,Flores,122,3,2026-10-23T14:17:09,3,J Balvin,Mi Gente,189.0
+7,Regina,Flores,122,4,2026-10-23T14:20:18,3,J Balvin,Un Día,230.0
+7,Regina,Flores,122,6,2026-10-23T14:24:17,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+7,Regina,Flores,335,0,2026-10-22T15:23:00,13,Grupo Frontera,Un x100to,194.0
+7,Regina,Flores,335,1,2026-10-22T15:26:14,6,Taylor Swift,Anti-Hero,200.0
+7,Regina,Flores,335,3,2026-10-22T15:29:50,6,Taylor Swift,Anti-Hero,200.0
+7,Regina,Flores,335,4,2026-10-22T15:33:10,10,Feid,Classy 101,200.0
+7,Regina,Flores,335,5,2026-10-22T15:36:30,5,Coldplay,Fireworks,221.0
+7,Regina,Flores,335,6,2026-10-22T15:40:11,11,Dua Lipa,Levitating,203.0
+7,Regina,Flores,163,0,2026-10-05T21:04:00,4,Rosalía,Malamente,150.0
+7,Regina,Flores,163,1,2026-10-05T21:06:30,14,Shakira,Hips Don't Lie,218.0
+7,Regina,Flores,163,2,2026-10-05T21:10:08,14,Shakira,Hips Don't Lie,218.0
+7,Regina,Flores,163,3,2026-10-05T21:13:46,5,Coldplay,Yellow,266.0
+7,Regina,Flores,163,4,2026-10-05T21:18:12,2,Karol G,Provenza,210.0
+7,Regina,Flores,163,5,2026-10-05T21:21:42,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+7,Regina,Flores,163,7,2026-10-05T21:24:44,3,J Balvin,Sigue,191.0
+8,Mateo,Sánchez,293,0,2026-10-28T08:53:00,7,Peso Pluma,PRC,184.0
+8,Mateo,Sánchez,293,1,2026-10-28T08:56:04,4,Rosalía,Malamente,150.0
+8,Mateo,Sánchez,293,2,2026-10-28T08:58:34,12,Ed Sheeran,Shape of You,233.0
+8,Mateo,Sánchez,293,3,2026-10-28T09:02:27,7,Peso Pluma,Lady Gaga,213.0
+8,Mateo,Sánchez,140,0,2026-10-20T16:05:00,5,Coldplay,Viva la Vida,242.0
+8,Mateo,Sánchez,140,1,2026-10-20T16:09:02,14,Shakira,Hips Don't Lie,218.0
+8,Mateo,Sánchez,140,2,2026-10-20T16:12:40,8,Natanael Cano,AMG,196.0
+8,Mateo,Sánchez,140,4,2026-10-20T16:16:17,10,Feid,Classy 101,200.0
+8,Mateo,Sánchez,140,5,2026-10-20T16:19:37,1,Bad Bunny,Tití Me Preguntó,243.0
+8,Mateo,Sánchez,140,6,2026-10-20T16:23:40,7,Peso Pluma,PRC,184.0
+8,Mateo,Sánchez,140,7,2026-10-20T16:26:44,3,J Balvin,Sigue,191.0
+8,Mateo,Sánchez,140,8,2026-10-20T16:29:55,7,Peso Pluma,PRC,184.0
+8,Mateo,Sánchez,250,0,2026-10-23T08:10:00,6,Taylor Swift,End Game,244.0
+8,Mateo,Sánchez,250,1,2026-10-23T08:14:04,8,Natanael Cano,AMG,196.0
+8,Mateo,Sánchez,250,2,2026-10-23T08:17:20,7,Peso Pluma,Tulum,203.0
+8,Mateo,Sánchez,250,3,2026-10-23T08:20:43,7,Peso Pluma,Tulum,203.0
+8,Mateo,Sánchez,250,4,2026-10-23T08:24:06,3,J Balvin,Sigue,191.0
+8,Mateo,Sánchez,250,6,2026-10-23T08:27:25,6,Taylor Swift,Anti-Hero,200.0
+8,Mateo,Sánchez,250,7,2026-10-23T08:30:45,2,Karol G,Provenza,210.0
+8,Mateo,Sánchez,285,0,2026-10-19T19:20:00,11,Dua Lipa,Levitating,203.0
+8,Mateo,Sánchez,285,1,2026-10-19T19:23:23,7,Peso Pluma,PRC,184.0
+8,Mateo,Sánchez,285,2,2026-10-19T19:26:27,6,Taylor Swift,Anti-Hero,200.0
+8,Mateo,Sánchez,285,3,2026-10-19T19:29:47,2,Karol G,TQG,198.0
+8,Mateo,Sánchez,285,4,2026-10-19T19:33:05,7,Peso Pluma,PRC,184.0
+8,Mateo,Sánchez,285,5,2026-10-19T19:36:09,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+8,Mateo,Sánchez,247,0,2026-10-10T16:00:00,7,Peso Pluma,Lady Gaga,213.0
+8,Mateo,Sánchez,247,2,2026-10-10T16:03:41,2,Karol G,TQG,198.0
+8,Mateo,Sánchez,247,3,2026-10-10T16:06:59,6,Taylor Swift,Anti-Hero,200.0
+8,Mateo,Sánchez,247,4,2026-10-10T16:10:19,7,Peso Pluma,Lady Gaga,213.0
+8,Mateo,Sánchez,365,0,2026-10-20T18:39:00,1,Bad Bunny,La Noche de Anoche,203.0
+8,Mateo,Sánchez,365,1,2026-10-20T18:42:23,8,Natanael Cano,AMG,196.0
+8,Mateo,Sánchez,365,2,2026-10-20T18:45:39,3,J Balvin,Un Día,230.0
+8,Mateo,Sánchez,365,4,2026-10-20T18:49:36,8,Natanael Cano,AMG,196.0
+9,Camila,Rivera,280,0,2026-10-18T14:57:00,10,Feid,Classy 101,200.0
+9,Camila,Rivera,280,1,2026-10-18T15:00:20,7,Peso Pluma,PRC,184.0
+9,Camila,Rivera,280,2,2026-10-18T15:03:24,6,Taylor Swift,End Game,244.0
+9,Camila,Rivera,280,3,2026-10-18T15:07:28,2,Karol G,TQG,198.0
+9,Camila,Rivera,280,4,2026-10-18T15:10:46,5,Coldplay,Yellow,266.0
+9,Camila,Rivera,280,5,2026-10-18T15:15:12,5,Coldplay,Fireworks,221.0
+9,Camila,Rivera,280,6,2026-10-18T15:18:53,1,Bad Bunny,Me Porto Bonito,178.0
+9,Camila,Rivera,280,7,2026-10-18T15:21:51,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+9,Camila,Rivera,117,1,2026-10-04T14:21:40,2,Karol G,Provenza,210.0
+9,Camila,Rivera,117,2,2026-10-04T14:25:10,11,Dua Lipa,Levitating,203.0
+9,Camila,Rivera,117,3,2026-10-04T14:28:33,7,Peso Pluma,PRC,184.0
+9,Camila,Rivera,117,5,2026-10-04T14:31:56,3,J Balvin,Mi Gente,189.0
+9,Camila,Rivera,117,6,2026-10-04T14:35:05,2,Karol G,Provenza,210.0
+9,Camila,Rivera,117,7,2026-10-04T14:38:35,1,Bad Bunny,Me Porto Bonito,178.0
+9,Camila,Rivera,111,0,2026-10-13T20:31:00,7,Peso Pluma,PRC,184.0
+9,Camila,Rivera,111,1,2026-10-13T20:34:04,5,Coldplay,Viva la Vida,242.0
+9,Camila,Rivera,111,2,2026-10-13T20:38:06,8,Natanael Cano,AMG,196.0
+9,Camila,Rivera,111,3,2026-10-13T20:41:22,5,Coldplay,Yellow,266.0
+9,Camila,Rivera,111,4,2026-10-13T20:45:48,3,J Balvin,Un Día,230.0
+9,Camila,Rivera,111,5,2026-10-13T20:49:38,2,Karol G,TQG,198.0
+9,Camila,Rivera,269,0,2026-10-11T10:46:00,4,Rosalía,Malamente,150.0
+9,Camila,Rivera,269,1,2026-10-11T10:48:30,7,Peso Pluma,PRC,184.0
+9,Camila,Rivera,269,2,2026-10-11T10:51:34,2,Karol G,Provenza,210.0
+9,Camila,Rivera,269,3,2026-10-11T10:55:04,6,Taylor Swift,Anti-Hero,200.0
+9,Camila,Rivera,269,4,2026-10-11T10:58:24,13,Grupo Frontera,Un x100to,194.0
+9,Camila,Rivera,269,5,2026-10-11T11:01:38,3,J Balvin,Un Día,230.0
+9,Camila,Rivera,269,6,2026-10-11T11:05:28,1,Bad Bunny,Tití Me Preguntó,243.0
+9,Camila,Rivera,269,7,2026-10-11T11:09:31,10,Feid,Classy 101,200.0
+9,Camila,Rivera,158,0,2026-10-11T12:37:00,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+9,Camila,Rivera,158,2,2026-10-11T12:40:09,14,Shakira,Hips Don't Lie,218.0
+9,Camila,Rivera,158,3,2026-10-11T12:43:47,4,Rosalía,Malamente,150.0
+9,Camila,Rivera,158,4,2026-10-11T12:46:17,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+9,Camila,Rivera,158,5,2026-10-11T12:49:02,5,Coldplay,Fireworks,221.0
+9,Camila,Rivera,158,6,2026-10-11T12:52:43,11,Dua Lipa,Levitating,203.0
+9,Camila,Rivera,158,7,2026-10-11T12:56:06,5,Coldplay,Fireworks,221.0
+9,Camila,Rivera,158,8,2026-10-11T12:59:47,11,Dua Lipa,Levitating,203.0
+9,Camila,Rivera,297,0,2026-10-26T18:52:00,14,Shakira,Hips Don't Lie,218.0
+9,Camila,Rivera,297,1,2026-10-26T18:55:38,13,Grupo Frontera,Un x100to,194.0
+9,Camila,Rivera,297,3,2026-10-26T18:59:04,5,Coldplay,Yellow,266.0
+10,Nicole,Armas,182,0,2026-10-15T21:49:00,2,Karol G,Provenza,210.0
+10,Nicole,Armas,182,1,2026-10-15T21:52:30,5,Coldplay,Viva la Vida,242.0
+10,Nicole,Armas,182,2,2026-10-15T21:56:32,11,Dua Lipa,Levitating,203.0
+10,Nicole,Armas,182,3,2026-10-15T21:59:55,6,Taylor Swift,Anti-Hero,200.0
+10,Nicole,Armas,182,4,2026-10-15T22:03:15,1,Bad Bunny,Tití Me Preguntó,243.0
+10,Nicole,Armas,174,0,2026-10-15T08:35:00,2,Karol G,Provenza,210.0
+10,Nicole,Armas,174,2,2026-10-15T08:38:57,14,Shakira,Hips Don't Lie,218.0
+10,Nicole,Armas,174,3,2026-10-15T08:42:35,11,Dua Lipa,Levitating,203.0
+10,Nicole,Armas,174,4,2026-10-15T08:45:58,3,J Balvin,Sigue,191.0
+10,Nicole,Armas,174,5,2026-10-15T08:49:09,6,Taylor Swift,Anti-Hero,200.0
+10,Nicole,Armas,174,7,2026-10-15T08:53:03,5,Coldplay,Yellow,266.0
+10,Nicole,Armas,120,1,2026-10-09T11:21:17,3,J Balvin,Sigue,191.0
+10,Nicole,Armas,120,2,2026-10-09T11:24:28,1,Bad Bunny,Tití Me Preguntó,243.0
+10,Nicole,Armas,120,3,2026-10-09T11:28:31,3,J Balvin,Mi Gente,189.0
+10,Nicole,Armas,120,4,2026-10-09T11:31:40,6,Taylor Swift,Anti-Hero,200.0
+10,Nicole,Armas,318,0,2026-10-11T12:58:00,6,Taylor Swift,Anti-Hero,200.0
+10,Nicole,Armas,318,1,2026-10-11T13:01:20,3,J Balvin,Sigue,191.0
+10,Nicole,Armas,318,2,2026-10-11T13:04:31,11,Dua Lipa,Levitating,203.0
+10,Nicole,Armas,318,3,2026-10-11T13:07:54,5,Coldplay,Yellow,266.0
+10,Nicole,Armas,318,4,2026-10-11T13:12:20,3,J Balvin,Sigue,191.0
+10,Nicole,Armas,159,0,2026-10-12T12:16:00,3,J Balvin,Sigue,191.0
+10,Nicole,Armas,159,1,2026-10-12T12:19:11,3,J Balvin,Mi Gente,189.0
+10,Nicole,Armas,159,2,2026-10-12T12:22:20,2,Karol G,TQG,198.0
+10,Nicole,Armas,159,3,2026-10-12T12:25:38,1,Bad Bunny,Me Porto Bonito,178.0
+10,Nicole,Armas,159,4,2026-10-12T12:28:36,1,Bad Bunny,Tití Me Preguntó,243.0
+10,Nicole,Armas,159,5,2026-10-12T12:32:39,5,Coldplay,Viva la Vida,242.0
+10,Nicole,Armas,159,6,2026-10-12T12:36:41,6,Taylor Swift,Anti-Hero,200.0
+10,Nicole,Armas,321,0,2026-10-13T17:53:00,11,Dua Lipa,Levitating,203.0
+10,Nicole,Armas,321,1,2026-10-13T17:56:23,3,J Balvin,Sigue,191.0
+10,Nicole,Armas,321,2,2026-10-13T17:59:34,3,J Balvin,Sigue,191.0
+10,Nicole,Armas,321,3,2026-10-13T18:02:45,7,Peso Pluma,Tulum,203.0
+10,Nicole,Armas,321,4,2026-10-13T18:06:08,11,Dua Lipa,Levitating,203.0
+10,Nicole,Armas,321,5,2026-10-13T18:09:31,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+11,Santiago,Cruz,125,0,2026-10-19T11:36:00,5,Coldplay,Yellow,266.0
+11,Santiago,Cruz,125,1,2026-10-19T11:40:26,3,J Balvin,Un Día,230.0
+11,Santiago,Cruz,125,2,2026-10-19T11:44:16,13,Grupo Frontera,Un x100to,194.0
+11,Santiago,Cruz,125,4,2026-10-19T11:47:49,8,Natanael Cano,AMG,196.0
+11,Santiago,Cruz,125,5,2026-10-19T11:51:05,5,Coldplay,Fireworks,221.0
+11,Santiago,Cruz,125,6,2026-10-19T11:54:46,1,Bad Bunny,Tití Me Preguntó,243.0
+11,Santiago,Cruz,125,7,2026-10-19T11:58:49,6,Taylor Swift,End Game,244.0
+11,Santiago,Cruz,197,0,2026-10-12T16:24:00,5,Coldplay,Viva la Vida,242.0
+11,Santiago,Cruz,197,1,2026-10-12T16:28:02,5,Coldplay,Fireworks,221.0
+11,Santiago,Cruz,197,3,2026-10-12T16:31:57,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+11,Santiago,Cruz,197,5,2026-10-12T16:34:47,6,Taylor Swift,End Game,244.0
+11,Santiago,Cruz,197,7,2026-10-12T16:39:23,5,Coldplay,Yellow,266.0
+11,Santiago,Cruz,394,0,2026-10-04T08:05:00,5,Coldplay,Fireworks,221.0
+11,Santiago,Cruz,394,2,2026-10-04T08:09:12,13,Grupo Frontera,Un x100to,194.0
+11,Santiago,Cruz,394,3,2026-10-04T08:12:26,3,J Balvin,Sigue,191.0
+11,Santiago,Cruz,394,4,2026-10-04T08:15:37,6,Taylor Swift,Anti-Hero,200.0
+11,Santiago,Cruz,394,5,2026-10-04T08:18:57,7,Peso Pluma,Lady Gaga,213.0
+11,Santiago,Cruz,394,6,2026-10-04T08:22:30,6,Taylor Swift,Cruel Summer,178.0
+11,Santiago,Cruz,216,0,2026-10-10T15:50:00,3,J Balvin,Sigue,191.0
+11,Santiago,Cruz,216,1,2026-10-10T15:53:11,5,Coldplay,Fireworks,221.0
+11,Santiago,Cruz,216,3,2026-10-10T15:57:22,5,Coldplay,Fireworks,221.0
+11,Santiago,Cruz,216,4,2026-10-10T16:01:03,6,Taylor Swift,End Game,244.0
+11,Santiago,Cruz,262,0,2026-10-27T21:55:00,8,Natanael Cano,AMG,196.0
+11,Santiago,Cruz,262,1,2026-10-27T21:58:16,11,Dua Lipa,Levitating,203.0
+11,Santiago,Cruz,262,2,2026-10-27T22:01:39,8,Natanael Cano,AMG,196.0
+11,Santiago,Cruz,262,3,2026-10-27T22:04:55,11,Dua Lipa,Levitating,203.0
+11,Santiago,Cruz,262,4,2026-10-27T22:08:18,8,Natanael Cano,AMG,196.0
+11,Santiago,Cruz,262,5,2026-10-27T22:11:34,6,Taylor Swift,Anti-Hero,200.0
+11,Santiago,Cruz,262,6,2026-10-27T22:14:54,2,Karol G,TQG,198.0
+11,Santiago,Cruz,262,7,2026-10-27T22:18:12,14,Shakira,Hips Don't Lie,218.0
+11,Santiago,Cruz,262,8,2026-10-27T22:21:50,3,J Balvin,Mi Gente,189.0
+11,Santiago,Cruz,313,0,2026-10-23T11:28:00,13,Grupo Frontera,Un x100to,194.0
+11,Santiago,Cruz,313,1,2026-10-23T11:31:14,6,Taylor Swift,Cruel Summer,178.0
+11,Santiago,Cruz,313,2,2026-10-23T11:34:12,7,Peso Pluma,PRC,184.0
+11,Santiago,Cruz,313,3,2026-10-23T11:37:16,4,Rosalía,Malamente,150.0
+11,Santiago,Cruz,313,4,2026-10-23T11:39:46,6,Taylor Swift,End Game,244.0
+11,Santiago,Cruz,313,5,2026-10-23T11:43:50,6,Taylor Swift,Anti-Hero,200.0
+11,Santiago,Cruz,313,6,2026-10-23T11:47:10,4,Rosalía,Malamente,150.0
+12,Ximena,Morales,193,1,2026-10-01T15:06:14,8,Natanael Cano,AMG,196.0
+12,Ximena,Morales,193,2,2026-10-01T15:09:30,11,Dua Lipa,Levitating,203.0
+12,Ximena,Morales,193,3,2026-10-01T15:12:53,3,J Balvin,Mi Gente,189.0
+12,Ximena,Morales,193,5,2026-10-01T15:16:14,8,Natanael Cano,AMG,196.0
+12,Ximena,Morales,193,6,2026-10-01T15:19:30,2,Karol G,Provenza,210.0
+12,Ximena,Morales,141,0,2026-10-24T11:33:00,8,Natanael Cano,AMG,196.0
+12,Ximena,Morales,141,1,2026-10-24T11:36:16,3,J Balvin,Sigue,191.0
+12,Ximena,Morales,141,2,2026-10-24T11:39:27,2,Karol G,Provenza,210.0
+12,Ximena,Morales,141,3,2026-10-24T11:42:57,1,Bad Bunny,Tití Me Preguntó,243.0
+12,Ximena,Morales,141,4,2026-10-24T11:47:00,6,Taylor Swift,End Game,244.0
+12,Ximena,Morales,141,5,2026-10-24T11:51:04,4,Rosalía,Malamente,150.0
+12,Ximena,Morales,194,0,2026-10-09T20:45:00,5,Coldplay,Yellow,266.0
+12,Ximena,Morales,194,2,2026-10-09T20:50:02,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+12,Ximena,Morales,194,3,2026-10-09T20:52:47,6,Taylor Swift,Anti-Hero,200.0
+12,Ximena,Morales,194,4,2026-10-09T20:56:07,6,Taylor Swift,End Game,244.0
+12,Ximena,Morales,190,1,2026-10-27T18:45:13,3,J Balvin,Sigue,191.0
+12,Ximena,Morales,190,3,2026-10-27T18:48:53,3,J Balvin,Un Día,230.0
+12,Ximena,Morales,190,4,2026-10-27T18:52:43,11,Dua Lipa,Levitating,203.0
+12,Ximena,Morales,190,5,2026-10-27T18:56:06,10,Feid,Feliz Cumpleaños Ferxxo,165.0
+12,Ximena,Morales,190,6,2026-10-27T18:58:51,2,Karol G,Provenza,210.0
+12,Ximena,Morales,153,0,2026-10-05T10:20:00,7,Peso Pluma,Tulum,203.0
+12,Ximena,Morales,153,1,2026-10-05T10:23:23,2,Karol G,TQG,198.0
+12,Ximena,Morales,153,2,2026-10-05T10:26:41,12,Ed Sheeran,Shape of You,233.0
+12,Ximena,Morales,153,3,2026-10-05T10:30:34,11,Dua Lipa,Levitating,203.0
+12,Ximena,Morales,153,4,2026-10-05T10:33:57,11,Dua Lipa,Levitating,203.0
+12,Ximena,Morales,153,5,2026-10-05T10:37:20,10,Feid,Classy 101,200.0
+12,Ximena,Morales,153,6,2026-10-05T10:40:40,3,J Balvin,Sigue,191.0
+12,Ximena,Morales,153,7,2026-10-05T10:43:51,6,Taylor Swift,End Game,244.0
+12,Ximena,Morales,271,1,2026-10-25T20:31:39,7,Peso Pluma,Tulum,203.0
+12,Ximena,Morales,271,2,2026-10-25T20:35:02,10,Feid,Classy 101,200.0
+12,Ximena,Morales,271,4,2026-10-25T20:38:42,1,Bad Bunny,Me Porto Bonito,178.0
+12,Ximena,Morales,271,5,2026-10-25T20:41:40,13,Grupo Frontera,Un x100to,194.0
+12,Ximena,Morales,271,6,2026-10-25T20:44:54,10,Feid,Classy 101,200.0
+12,Ximena,Morales,271,7,2026-10-25T20:48:14,3,J Balvin,Mi Gente,189.0
+12,Ximena,Morales,271,8,2026-10-25T20:51:23,4,Rosalía,Malamente,150.0

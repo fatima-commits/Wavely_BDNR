@@ -1,0 +1,77 @@
+user_id,skipped_at,song_title,artist_name,seconds_played
+1,2026-10-23T19:57:23,Levitating,Dua Lipa,35
+1,2026-10-23T19:57:58,Cruel Summer,Taylor Swift,37
+1,2026-10-23T19:58:35,Cruel Summer,Taylor Swift,9
+1,2026-10-07T18:45:00,Tití Me Preguntó,Bad Bunny,24
+1,2026-10-07T18:45:24,Anti-Hero,Taylor Swift,11
+1,2026-10-22T21:52:19,Anti-Hero,Taylor Swift,32
+1,2026-10-22T21:52:51,Me Porto Bonito,Bad Bunny,13
+1,2026-10-21T16:25:00,Anti-Hero,Taylor Swift,21
+1,2026-10-21T16:25:21,Levitating,Dua Lipa,32
+1,2026-10-21T16:32:39,Levitating,Dua Lipa,32
+2,2026-10-09T20:59:12,Feliz Cumpleaños Ferxxo,Feid,7
+2,2026-10-04T20:41:43,Levitating,Dua Lipa,28
+3,2026-10-11T10:03:00,Levitating,Dua Lipa,9
+3,2026-10-11T10:07:12,Me Porto Bonito,Bad Bunny,24
+3,2026-10-11T10:07:36,Me Porto Bonito,Bad Bunny,31
+3,2026-10-15T09:52:01,Un x100to,Grupo Frontera,24
+3,2026-10-22T10:11:29,TQG,Karol G,38
+4,2026-10-24T16:07:27,Un Día,J Balvin,21
+4,2026-10-08T16:32:50,Viva la Vida,Coldplay,34
+4,2026-10-08T16:41:32,Provenza,Karol G,27
+4,2026-10-21T08:25:27,TQG,Karol G,39
+4,2026-10-21T08:39:38,Un x100to,Grupo Frontera,19
+4,2026-10-28T19:01:54,Tulum,Peso Pluma,19
+5,2026-10-04T18:58:23,AMG,Natanael Cano,21
+5,2026-10-15T16:17:38,Tití Me Preguntó,Bad Bunny,35
+5,2026-10-15T16:21:11,End Game,Taylor Swift,10
+5,2026-10-15T16:21:21,Un Día,J Balvin,22
+5,2026-10-12T20:21:42,Tulum,Peso Pluma,37
+5,2026-10-25T21:39:00,Yellow,Coldplay,22
+5,2026-10-02T10:19:55,Cruel Summer,Taylor Swift,36
+5,2026-10-02T10:20:31,PRC,Peso Pluma,30
+5,2026-10-02T10:21:01,Me Porto Bonito,Bad Bunny,24
+5,2026-10-02T10:21:25,Classy 101,Feid,21
+5,2026-10-02T10:21:46,La Noche de Anoche,Bad Bunny,32
+6,2026-10-25T18:08:55,PRC,Peso Pluma,10
+6,2026-10-15T20:39:23,End Game,Taylor Swift,26
+6,2026-10-13T10:51:33,Tulum,Peso Pluma,24
+6,2026-10-08T16:01:20,Lady Gaga,Peso Pluma,35
+7,2026-10-10T14:15:02,Levitating,Dua Lipa,29
+7,2026-10-10T14:22:18,Feliz Cumpleaños Ferxxo,Feid,26
+7,2026-10-27T18:34:08,Classy 101,Feid,26
+7,2026-10-09T10:04:03,Cruel Summer,Taylor Swift,16
+7,2026-10-09T10:04:19,AMG,Natanael Cano,25
+7,2026-10-23T14:16:39,Me Porto Bonito,Bad Bunny,30
+7,2026-10-23T14:24:08,End Game,Taylor Swift,9
+7,2026-10-23T14:27:02,Viva la Vida,Coldplay,14
+7,2026-10-22T15:29:34,La Noche de Anoche,Bad Bunny,16
+7,2026-10-05T21:24:27,Sigue,J Balvin,17
+8,2026-10-28T09:06:00,Lady Gaga,Peso Pluma,24
+8,2026-10-20T16:15:56,Tití Me Preguntó,Bad Bunny,21
+8,2026-10-23T08:27:17,Sigue,J Balvin,8
+8,2026-10-10T16:03:33,Tulum,Peso Pluma,8
+8,2026-10-20T18:49:29,Shape of You,Ed Sheeran,7
+9,2026-10-04T14:21:00,Classy 101,Feid,40
+9,2026-10-04T14:31:37,Classy 101,Feid,19
+9,2026-10-11T12:39:45,Hips Don't Lie,Shakira,24
+9,2026-10-26T18:58:52,Tulum,Peso Pluma,12
+9,2026-10-26T19:03:30,Yellow,Coldplay,25
+9,2026-10-26T19:03:55,End Game,Taylor Swift,18
+10,2026-10-15T08:38:30,Sigue,J Balvin,27
+10,2026-10-15T08:52:29,Levitating,Dua Lipa,34
+10,2026-10-15T08:57:29,Me Porto Bonito,Bad Bunny,20
+10,2026-10-09T11:21:00,Tulum,Peso Pluma,17
+11,2026-10-19T11:47:30,Me Porto Bonito,Bad Bunny,19
+11,2026-10-12T16:31:43,Un x100to,Grupo Frontera,14
+11,2026-10-12T16:34:42,Tulum,Peso Pluma,5
+11,2026-10-12T16:38:51,Un Día,J Balvin,32
+11,2026-10-04T08:08:41,Anti-Hero,Taylor Swift,31
+11,2026-10-10T15:56:52,PRC,Peso Pluma,30
+12,2026-10-01T15:06:00,Un x100to,Grupo Frontera,14
+12,2026-10-01T15:16:02,PRC,Peso Pluma,12
+12,2026-10-09T20:49:26,End Game,Taylor Swift,36
+12,2026-10-27T18:45:00,Viva la Vida,Coldplay,13
+12,2026-10-27T18:48:24,Malamente,Rosalía,29
+12,2026-10-25T20:31:00,Viva la Vida,Coldplay,39
+12,2026-10-25T20:38:22,Cruel Summer,Taylor Swift,20
