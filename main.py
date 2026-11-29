@@ -1,50 +1,65 @@
-# Menú consultas de Wavely
-CONSULTAS = [
-    "Historial de reproducción por sesión",
-    "Canciones escuchadas por usuario en una sesión",
-    "Usuarios que escucharon una canción específica",
-    "Historial de reproducción de un usuario por día",
-    "Reproducciones diarias de un artista",
-    "Historial de búsquedas de un usuario",
-    "Canciones saltadas por un usuario en un mes",
-    "Top canciones más escuchadas de un usuario en un período",
-    "Detalles de una canción específica",
-    "Perfil de un artista",
-    "Contenido de una playlist",
-    "Álbumes de un artista ordenados por fecha",
-    "Búsqueda de canciones por texto",
-    "Duración total de un álbum",
-    "Resumen del catálogo de un artista",
-    "Lanzamientos más recientes por género",
-    "Artistas recomendados por mi red",
-    "Canciones de artistas relacionados",
-    "Grados de separación entre artistas",
-    "Usuarios con gustos similares",
-    "Playlists de mi red con un artista",
-    "Red de colaboraciones de un artista",
-    "Amigos mutuos que siguen a un artista",
-    "Conciertos dentro de cierta zona"
-]
+"""Interfaz web de Wavely. Ejecuta: python app.py  y abre http://localhost:5000"""
+import time
+from datetime import date, datetime
+from decimal import Decimal
+
+from bson.objectid import ObjectId
+from flask import Flask, jsonify, request, send_from_directory
+
+from connect import get_connection
+from consultas import CONSULTAS, ejecutar
+
+app = Flask(__name__, static_folder="web", static_url_path="")
 
 
-def main():
-    while True:
-        print("\n========== WAVELY ==========")
-        for i, consulta in enumerate(CONSULTAS, start=1):
-            print(f"{i}. {consulta}")
-        print("0. Salir")
+def a_json(x):
+    """Convierte filas de Cassandra, ObjectId y fechas a algo que JSON entienda."""
+    if hasattr(x, "_asdict"):
+        x = x._asdict()
+    if isinstance(x, dict):
+        return {k: a_json(v) for k, v in x.items()}
+    if isinstance(x, (list, tuple)):
+        return [a_json(v) for v in x]
+    if isinstance(x, ObjectId):
+        return str(x)
+    if isinstance(x, (datetime, date)):
+        return x.isoformat()
+    if isinstance(x, Decimal):
+        return float(x)
+    if x is not None and type(x).__name__ == "Date":  # tipo date de cassandra-driver
+        return str(x)
+    return x
 
-        opcion = input("Elige una consulta: ")
 
-        if opcion == "0":
-            print("Hasta luego.")
-            break
-        elif opcion.isdigit() and 1 <= int(opcion) <= len(CONSULTAS):
-            print(f"\nConsulta seleccionada: {CONSULTAS[int(opcion) - 1]}")
-            print("(Pendiente de implementar)")
-        else:
-            print("Opción no válida, intenta de nuevo.")
+@app.get("/")
+def inicio():
+    return send_from_directory(app.static_folder, "index.html")
+
+
+@app.get("/api/consultas")
+def lista():
+    return jsonify([{"id": i, "name": c["name"], "db": c["db"], "view": c.get("view", "table"),
+                     "params": c["params"]} for i, c in enumerate(CONSULTAS)])
+
+
+@app.post("/api/consultas/<int:indice>")
+def correr(indice):
+    if not 0 <= indice < len(CONSULTAS):
+        return jsonify(error="Esa consulta no existe."), 404
+    db = CONSULTAS[indice]["db"]
+    inicio = time.perf_counter()
+    try:
+        resultado = ejecutar(indice, get_connection(db), request.get_json(silent=True) or {})
+    except ValueError as e:
+        return jsonify(error=f"Revisa los parámetros: {e}"), 400
+    except Exception as e:
+        base = {"mongo": "MongoDB", "cassandra": "Cassandra", "dgraph": "Dgraph"}[db]
+        return jsonify(error=f"No se pudo consultar {base}. Revisa que su contenedor esté levantado "
+                             f"(docker compose up -d) y que hayas corrido populate.py. Detalle: {e}"), 503
+    if isinstance(resultado, dict) and "error" in resultado:  # p. ej. id de Mongo mal escrito
+        return jsonify(error=resultado["error"]), 400
+    return jsonify(data=a_json(resultado), ms=round((time.perf_counter() - inicio) * 1000, 1))
 
 
 if __name__ == "__main__":
-    main()
+    app.run(debug=True, port=5000)

@@ -1,3 +1,4 @@
+import re
 from bson.objectid import ObjectId
 from pymongo import ASCENDING, DESCENDING, TEXT
 
@@ -35,6 +36,7 @@ def get_song_details(db, song_id_str):
         "artist.name": 1,
         "album.album_id": 1,
         "album.name": 1,
+        "album.cover_url": 1,
         "_id": 0
     }
 
@@ -104,6 +106,7 @@ def get_albums_by_artist(db, artist_id_str):
         "title": 1,
         "release_date": 1,
         "album_type": 1,
+        "cover_url": 1,
         "_id": 0
     }
 
@@ -111,9 +114,8 @@ def get_albums_by_artist(db, artist_id_str):
     return list(cursor)
 
 
-# Req 5
+# Req 5 (el índice de texto se crea en create_mongo_indexes)
 def search_songs_by_text(db, search_text):
-    db.songs.create_index([("title", TEXT)], default_language="spanish")
     filtro = {
         "$text": {
             "$search": search_text
@@ -128,8 +130,12 @@ def search_songs_by_text(db, search_text):
         "_id": 0
     }
 
-    cursor = db.songs.find(filtro, proyeccion).limit(20)
-    return list(cursor)
+    resultados = list(db.songs.find(filtro, proyeccion).limit(20))
+    if not resultados:
+        # $text solo encuentra palabras completas; para coincidencias parciales ("Tit" -> "Tití") se usa regex
+        filtro = {"title": {"$regex": re.escape(search_text), "$options": "i"}}
+        resultados = list(db.songs.find(filtro, proyeccion).limit(20))
+    return resultados
 
 
 # req 6
@@ -208,6 +214,7 @@ def get_latest_releases_by_genre(db, genre):
         "title": 1,
         "artist_name": 1,
         "release_date": 1,
+        "cover_url": 1,
         "_id": 0
     }
 

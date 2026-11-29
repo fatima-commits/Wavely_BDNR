@@ -102,3 +102,51 @@ def create_cassandra_schema(session):
     """)
  
     print("Keyspace y tablas de Cassandra creados correctamente.")
+
+# Consultas (cada una lee una sola partición, sin ALLOW FILTERING)
+
+# Req 1
+def get_song_in_session(session, session_id, item_in_session):
+    return session.execute(
+        "SELECT artist_name, song_title, song_length FROM songs_by_session "
+        "WHERE session_id = %s AND item_in_session = %s", (session_id, item_in_session)).one()
+
+# Req 2
+def get_songs_by_user_session(session, user_id, session_id):
+    return list(session.execute(
+        "SELECT artist_name, song_title FROM songs_by_user_session "
+        "WHERE user_id = %s AND session_id = %s", (user_id, session_id)))
+
+# Req 3
+def get_users_by_song(session, song_title):
+    return list(session.execute(
+        "SELECT first_name, last_name FROM users_by_song WHERE song_title = %s", (song_title,)))
+
+# Req 4
+def get_plays_by_user_day(session, user_id, play_date):
+    return list(session.execute(
+        "SELECT played_at, song_title, artist_name FROM plays_by_user_day "
+        "WHERE user_id = %s AND play_date = %s", (user_id, play_date)))
+
+# Req 5
+def get_artist_daily_plays(session, artist_id, date_from, date_to):
+    return list(session.execute(
+        "SELECT play_date, play_count FROM plays_by_artist_day "
+        "WHERE artist_id = %s AND play_date >= %s AND play_date <= %s", (artist_id, date_from, date_to)))
+
+# Req 6
+def get_last_searches(session, user_id):
+    return list(session.execute(
+        "SELECT searched_at, search_query FROM searches_by_user WHERE user_id = %s LIMIT 20", (user_id,)))
+
+# Req 7
+def get_skips_by_user_month(session, user_id, year_month):
+    return list(session.execute(
+        "SELECT skipped_at, song_title, artist_name, seconds_played FROM skips_by_user_month "
+        "WHERE user_id = %s AND year_month = %s", (user_id, year_month)))
+
+# Req 8
+def get_top_songs_by_user_month(session, user_id, year_month):
+    return list(session.execute(
+        "SELECT first_name, last_name, song_title, artist_name, play_count FROM top_songs_by_user_month "
+        "WHERE user_id = %s AND year_month = %s", (user_id, year_month)))
