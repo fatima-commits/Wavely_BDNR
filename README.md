@@ -23,10 +23,13 @@ Wavely_BDNR/
 ├── Cassandra/        # Keyspace y tablas de Cassandra
 ├── Mongo/            # Índices y consultas de MongoDB
 ├── Dgraph/           # Schema, índices y consultas de Dgraph
-├── data/             # Datos de prueba en CSV (mongo_data.csv y data/dgraph/)
+├── data/             # Datos de prueba en CSV (mongo_data.csv, data/cassandra/ y data/dgraph/)
 ├── connect.py        # Conexiones a MongoDB, Cassandra y Dgraph
 ├── populate.py       # Carga de datos en las tres bases
-├── main.py           # Menú de consultas
+├── consultas.py      # Catálogo de las 24 consultas (lo usan main.py y app.py)
+├── main.py           # Menú de consultas en consola
+├── app.py            # Servidor de la interfaz web (Flask)
+├── web/index.html    # Interfaz web
 └── README.md
 ```
 
@@ -68,3 +71,9 @@ Este script crea los esquemas e índices de cada base de datos y carga los datos
 python main.py
 ```
 Se muestra un menú con las 24 consultas del proyecto (8 por base de datos).
+
+### 5. Interfaz web (opcional)
+```bash
+python app.py
+```
+Abre http://localhost:5000. Elige una consulta en la barra lateral, ajusta los parámetros (ya vienen con los filtros del reporte) y presiona play.
