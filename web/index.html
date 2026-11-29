@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wavely</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --noche: #0D0A1A;   /* fondo */
+    --capa: #17122B;    /* paneles */
+    --capa2: #231B40;   /* hover / filas */
+    --tinta: #F3EEFF;   /* texto */
+    --bruma: #9C93BC;   /* texto secundario */
+    --pulso: #FF3D8B;   /* acción principal */
+    --marea: #3CE6C8;   /* datos */
+    --tono: var(--pulso); /* color de la sección activa */
+    --display: "Unbounded", system-ui, sans-serif;
+    --texto: "Figtree", system-ui, sans-serif;
+  }
+  [data-db="cassandra"] { --tono: #FF3D8B; }
+  [data-db="mongo"]     { --tono: #A77BFF; }
+  [data-db="dgraph"]    { --tono: #3CE6C8; }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: #000; color: var(--tinta);
+    font: 15px/1.5 var(--texto);
+    display: grid; grid-template: 1fr auto / 300px 1fr; gap: 8px; padding: 8px;
+    overflow: hidden;
+  }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--marea); outline-offset: 2px; }
+
+  /* ---------- barra lateral ---------- */
+  aside {
+    background: var(--capa); border-radius: 14px; padding: 20px 12px;
+    overflow-y: auto; display: flex; flex-direction: column; gap: 18px;
+  }
+  .logo {
+    display: flex; align-items: center; gap: 10px; padding: 0 10px;
+    font: 900 26px/1 var(--display); letter-spacing: -0.03em; background: none; border: 0; cursor: pointer;
+  }
+  .logo svg { flex: none; }
+  .filtro {
+    width: 100%; background: var(--noche); border: 1px solid transparent; border-radius: 999px;
+    padding: 10px 16px; color: var(--tinta);
+  }
+  .filtro::placeholder { color: var(--bruma); }
+  .grupo h2 {
+    font: 700 13px/1 var(--display); margin: 0 10px 8px; display: flex; align-items: baseline; gap: 8px;
+  }
+  .grupo h2 small { font: 500 12px var(--texto); color: var(--bruma); }
+  .grupo ul { list-style: none; margin: 0; padding: 0; }
+  .grupo + .grupo { margin-top: 10px; }
+  .item {
+    width: 100%; display: flex; align-items: center; gap: 12px; text-align: left;
+    background: none; border: 0; border-radius: 8px; padding: 7px 10px; cursor: pointer; color: var(--bruma);
+  }
+  .item:hover { background: var(--capa2); color: var(--tinta); }
+  .item[aria-current="true"] { background: var(--capa2); color: var(--tinta); }
+  .item[aria-current="true"] .mini { background: var(--tono); color: var(--noche); }
+  .mini {
+    flex: none; width: 36px; height: 36px; border-radius: 6px; display: grid; place-items: center;
+    background: var(--noche); color: var(--tono); font: 700 12px var(--display);
+  }
+  .item span:last-child { font-size: 14px; line-height: 1.25; }
+
+  /* ---------- principal ---------- */
+  main { background: var(--capa); border-radius: 14px; overflow-y: auto; position: relative; }
+  .hero {
+    padding: 56px 32px 28px; position: relative; overflow: hidden;
+    background: linear-gradient(180deg, color-mix(in srgb, var(--tono) 55%, var(--capa)) 0%, var(--capa) 100%);
+  }
+  .ola { position: absolute; right: -10px; bottom: 0; width: 62%; height: 78%; opacity: .5; pointer-events: none; }
+  .ola rect { fill: var(--noche); transform-box: fill-box; transform-origin: bottom; }
+  .sonando .ola rect { animation: latir .9s ease-in-out infinite alternate; animation-delay: calc(var(--i) * -73ms); }
+  @keyframes latir { to { transform: scaleY(.25); } }
+  .tipo { font-weight: 600; font-size: 13px; position: relative; }
+  .hero h1 {
+    font: 900 clamp(30px, 4.6vw, 64px)/1.02 var(--display); letter-spacing: -0.035em;
+    margin: 8px 0 22px; max-width: 18ch; position: relative; text-wrap: balance;
+  }
+  .controles { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px; position: relative; }
+  .play {
+    width: 64px; height: 64px; border-radius: 50%; border: 0; cursor: pointer; flex: none;
+    background: var(--tono); color: var(--noche); display: grid; place-items: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .35);
+    transition: transform .15s;
+  }
+  .play:hover { transform: scale(1.06); }
+  .play:active { transform: scale(.96); }
+  .campo { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: color-mix(in srgb, var(--tinta) 75%, transparent); }
+  .campo input {
+    background: color-mix(in srgb, var(--noche) 55%, transparent); border: 1px solid color-mix(in srgb, var(--tinta) 18%, transparent);
+    border-radius: 999px; padding: 9px 16px; min-width: 0; width: 15ch; font-size: 14px; font-weight: 600;
+  }
+  .campo input.ancho { width: 26ch; }
+  .campo input:focus { border-color: var(--tinta); outline: none; }
+
+  .contenido { padding: 8px 32px 40px; }
+  .vacio { color: var(--bruma); padding: 24px 0; max-width: 52ch; }
+  .error { color: #FFB3CF; background: #3A1028; border-radius: 10px; padding: 14px 18px; max-width: 70ch; }
+
+  /* lista de canciones */
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-weight: 500; font-size: 13px; color: var(--bruma); padding: 8px 12px; border-bottom: 1px solid var(--capa2); }
+  td { padding: 10px 12px; font-size: 14px; color: var(--bruma); }
+  td:first-child, th:first-child { width: 40px; text-align: right; font-variant-numeric: tabular-nums; }
+  td.fuerte { color: var(--tinta); font-weight: 600; }
+  tbody tr:hover td { background: var(--capa2); }
+  tbody tr:hover td:first-child { border-radius: 8px 0 0 8px; color: var(--tono); }
+  tbody tr:hover td:last-child { border-radius: 0 8px 8px 0; }
+  td.num { font-variant-numeric: tabular-nums; }
+
+  /* ficha (un documento) */
+  .ficha { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; margin-top: 8px; }
+  .dato { background: var(--noche); border-radius: 12px; padding: 16px 18px; }
+  .dato b { display: block; font: 700 20px/1.2 var(--display); margin-top: 4px; word-break: break-word; }
+  .dato span { color: var(--bruma); font-size: 13px; }
+
+  /* barras */
+  .barras { display: flex; align-items: flex-end; gap: 6px; height: 260px; padding-top: 24px; }
+  .barra { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end; }
+  .barra i { width: 100%; max-width: 46px; background: var(--marea); border-radius: 8px 8px 3px 3px; min-height: 4px; }
+  .barra b { font: 700 13px var(--display); }
+  .barra span { font-size: 11px; color: var(--bruma); white-space: nowrap; }
+
+  /* portadas */
+  .portadas { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 18px; margin-top: 8px; }
+  .disco { background: var(--noche); border-radius: 12px; padding: 12px; }
+  .arte {
+    aspect-ratio: 1; border-radius: 8px; margin-bottom: 12px; display: flex; align-items: flex-end; padding: 12px;
+    font: 900 18px/1.05 var(--display); letter-spacing: -0.02em; color: #fff; overflow: hidden;
+  }
+  .disco b { display: block; font-weight: 700; }
+  .disco span { color: var(--bruma); font-size: 13px; }
+
+  /* perfil */
+  .perfil h3 { font: 900 clamp(40px, 7vw, 96px)/.95 var(--display); letter-spacing: -0.045em; margin: 10px 0 12px; }
+  .perfil .oyentes { font-size: 16px; }
+  .perfil p { max-width: 60ch; color: var(--bruma); font-size: 16px; }
+  .redes { display: flex; gap: 8px; flex-wrap: wrap; }
+  .redes a { border: 1px solid var(--capa2); border-radius: 999px; padding: 7px 16px; color: var(--tinta); text-decoration: none; font-weight: 600; font-size: 14px; }
+  .redes a:hover { border-color: var(--tinta); }
+
+  /* ruta entre artistas */
+  .ruta { display: flex; align-items: center; flex-wrap: wrap; gap: 0; margin: 24px 0; }
+  .nodo { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 120px; text-align: center; }
+  .avatar {
+    width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center;
+    font: 900 26px var(--display); color: var(--noche);
+  }
+  .nodo b { font-size: 14px; }
+  .enlace { flex: 1; min-width: 28px; height: 3px; background: repeating-linear-gradient(90deg, var(--marea) 0 8px, transparent 8px 14px); margin-bottom: 34px; }
+  .saltos { font: 700 18px var(--display); }
+
+  /* conciertos */
+  .boletos { display: grid; gap: 12px; margin-top: 8px; max-width: 760px; }
+  .boleto { display: grid; grid-template-columns: 92px 1fr auto; align-items: center; gap: 18px; background: var(--noche); border-radius: 12px; padding: 14px 18px; }
+  .fecha { text-align: center; border-right: 2px dashed var(--capa2); padding-right: 16px; }
+  .fecha b { display: block; font: 900 32px/1 var(--display); color: var(--tono); }
+  .fecha span { font-size: 12px; color: var(--bruma); }
+  .boleto h4 { margin: 0; font-size: 16px; }
+  .boleto p { margin: 2px 0 0; color: var(--bruma); font-size: 13px; }
+  .precio { font: 700 16px var(--display); }
+
+  /* inicio */
+  .saludo { font: 900 clamp(28px, 3.6vw, 46px)/1.05 var(--display); letter-spacing: -0.03em; margin: 0 0 24px; }
+  .atajos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; margin-bottom: 36px; }
+  .atajo {
+    display: flex; align-items: center; gap: 14px; background: var(--capa2); border: 0; border-radius: 8px;
+    overflow: hidden; cursor: pointer; text-align: left; padding: 0 14px 0 0; font-weight: 700; font-size: 14px;
+  }
+  .atajo:hover { background: color-mix(in srgb, var(--capa2) 70%, var(--tinta) 10%); }
+  .atajo .mini { width: 64px; height: 64px; border-radius: 0; background: var(--tono); color: var(--noche); font-size: 18px; }
+  .seccion h3 { font: 700 20px var(--display); margin: 0 0 4px; }
+  .seccion p { color: var(--bruma); margin: 0 0 16px; max-width: 60ch; }
+
+  /* barra inferior */
+  footer {
+    grid-column: 1 / -1; background: var(--noche); border-radius: 14px; padding: 12px 18px;
+    display: flex; align-items: center; gap: 16px; min-height: 68px;
+  }
+  .eq { display: flex; gap: 3px; align-items: flex-end; height: 22px; }
+  .eq i { width: 4px; height: 100%; background: var(--bruma); border-radius: 2px; transform-origin: bottom; transform: scaleY(.3); }
+  .sonando .eq i { background: var(--tono); animation: latir .5s ease-in-out infinite alternate; }
+  .sonando .eq i:nth-child(2) { animation-delay: -.2s; }
+  .sonando .eq i:nth-child(3) { animation-delay: -.35s; }
+  .sonando .eq i:nth-child(4) { animation-delay: -.1s; }
+  footer b { display: block; font-size: 14px; }
+  footer span { color: var(--bruma); font-size: 13px; }
+  .bases { margin-left: auto; display: flex; gap: 6px; }
+  .bases span { border: 1px solid var(--capa2); border-radius: 999px; padding: 4px 12px; font-size: 12px; }
+
+  @media (max-width: 820px) {
+    body { grid-template: auto 1fr auto / 1fr; overflow: auto; height: auto; }
+    aside { max-height: 42vh; }
+    .hero { padding: 36px 20px 22px; }
+    .contenido { padding: 8px 16px 32px; }
+    .bases { display: none; }
+    .boleto { grid-template-columns: 70px 1fr; }
+    .precio { grid-column: 2; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<aside aria-label="Consultas">
+  <button class="logo" id="irInicio" aria-label="Inicio">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+      <circle cx="17" cy="17" r="17" fill="#FF3D8B"/>
+      <path d="M7 18c2.5-6 4.5-6 6 0s3.5 6 5 0 3.5-6 5 0 3 4 4 2" stroke="#0D0A1A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    Wavely
+  </button>
+  <input class="filtro" id="filtro" type="search" placeholder="Buscar una consulta" aria-label="Buscar una consulta">
+  <nav id="menu"></nav>
+</aside>
+
+<main id="main" data-db="cassandra"></main>
+
+<footer id="pie" data-db="cassandra">
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div><b id="pieTitulo">Nada sonando todavía</b><span id="pieEstado">Elige una consulta y dale play</span></div>
+  <div class="bases" aria-label="Bases de datos"><span>Cassandra</span><span>MongoDB</span><span>Dgraph</span></div>
+</footer>
+
+<script>
+const GRUPOS = {
+  cassandra: { titulo: "Tu actividad", base: "Cassandra", texto: "Lo que escuchaste, buscaste y saltaste, día por día." },
+  mongo:     { titulo: "Catálogo",     base: "MongoDB",   texto: "Canciones, artistas, álbumes y playlists." },
+  dgraph:    { titulo: "Tu red",       base: "Dgraph",    texto: "A quién sigues, qué escuchan y a dónde ir en vivo." },
+};
+const NOMBRES = {
+  artist_name: "Artista", song_title: "Canción", title: "Título", song_length: "Duración", first_name: "Nombre",
+  last_name: "Apellido", played_at: "Hora", play_date: "Día", play_count: "Reproducciones", searched_at: "Fecha",
+  search_query: "Búsqueda", skipped_at: "Fecha", seconds_played: "Escuchado", artist_id: "Id artista",
+  song_id: "Id canción", album_id: "Id álbum", album_name: "Álbum", genre_name: "Género", user_id: "Id usuario",
+  seguidores_en_comun: "Seguidores en común", artistas_en_comun: "Artistas en común", playlist_id: "Id playlist",
+  playlist_name: "Playlist", creador: "Creada por", num_canciones_artista: "Canciones del artista", nivel: "Nivel",
+  num_colaboraciones: "Colaboraciones", total_tracks: "Canciones", total_duration_ms: "Duración total",
+  total_songs_released: "Canciones publicadas", average_song_duration_ms: "Duración promedio",
+  duration_ms: "Duración", release_date: "Lanzamiento", "artist.name": "Artista", "artist.artist_id": "Id artista",
+  "album.name": "Álbum", "album.album_id": "Id álbum", "album.cover_url": "Portada", album_type: "Tipo",
+};
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const nombre = k => NOMBRES[k] ?? k.replaceAll("_", " ");
+let consultas = [], actual = null;
+const ONDA = `<svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><path d="M2 10c2.5-7 4.5-7 6.5 0s4 7 6.5 0 4-7 6.5 0 3.5 5 6 2" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`;
+
+function mmss(seg) { seg = Math.round(seg); return `${Math.floor(seg / 60)}:${String(seg % 60).padStart(2, "0")}`; }
+function fechaBonita(v, conHora) {
+  const d = new Date(v.length === 10 ? v + "T12:00:00" : v);
+  if (isNaN(d)) return v;
+  return d.toLocaleString("es-MX", conHora ? { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }
+                                           : { day: "numeric", month: "short", year: "numeric" });
+}
+function valor(k, v) {
+  if (v == null) return "—";
+  if (typeof v === "object") {
+    if (v.first_name) return `${v.first_name} ${v.last_name}`;
+    if (v.coordinates) return v.coordinates.map(n => n.toFixed(3)).join(", ");
+    return JSON.stringify(v);
+  }
+  if (/_ms$/.test(k)) return mmss(v / 1000);
+  if (k === "song_length") return mmss(v);
+  if (k === "seconds_played") return `${v} s`;
+  if (/(_at)$/.test(k)) return fechaBonita(v, true);
+  if (/(date)$/.test(k) && typeof v === "string") return fechaBonita(v.slice(0, 10));
+  if (typeof v === "number") return v.toLocaleString("es-MX", { maximumFractionDigits: 1 });
+  return v;
+}
+function aplanar(o, pre = "") {
+  const out = {};
+  for (const [k, v] of Object.entries(o)) {
+    if (v && typeof v === "object" && !Array.isArray(v) && !v.coordinates && !v.first_name) Object.assign(out, aplanar(v, pre + k + "."));
+    else out[pre + k] = v;
+  }
+  return out;
+}
+// Color estable a partir de un texto (para portadas y avatares)
+function matiz(t) { let h = 0; for (const c of t) h = (h * 31 + c.charCodeAt(0)) % 360; return h; }
+function arte(t) { const h = matiz(t); return `background: linear-gradient(135deg, hsl(${h} 85% 62%), hsl(${(h + 70) % 360} 70% 32%))`; }
+const iniciales = t => t.split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join("").toUpperCase();
+
+/* ---------- vistas de resultados ---------- */
+const VISTAS = {
+  table(data) {
+    if (!Array.isArray(data)) return VISTAS.ficha(data);
+    if (!data.length) return `<p class="vacio">No hay resultados con esos parámetros. Prueba con otros valores y vuelve a darle play.</p>`;
+    const filas = data.map(d => aplanar(d)), cols = Object.keys(filas[0]);
+    const fuerte = cols.find(c => /title|query|^name$|playlist_name/.test(c)) ?? cols.find(c => /artist_name|first_name/.test(c)) ?? cols[0];
+    return `<table><thead><tr><th>#</th>${cols.map(c => `<th>${esc(nombre(c))}</th>`).join("")}</tr></thead><tbody>
+      ${filas.map((f, i) => `<tr><td>${i + 1}</td>${cols.map(c =>
+        `<td class="${c === fuerte ? "fuerte" : typeof f[c] === "number" ? "num" : ""}">${esc(valor(c, f[c]))}</td>`).join("")}</tr>`).join("")}
+      </tbody></table>`;
+  },
+  ficha(data) {
+    if (!data) return `<p class="vacio">No encontramos nada con esos parámetros. Revisa el id o el texto y vuelve a intentar.</p>`;
+    const f = aplanar(data);
+    return `<div class="ficha">${Object.entries(f).map(([k, v]) =>
+      `<div class="dato"><span>${esc(nombre(k))}</span><b>${esc(valor(k, v))}</b></div>`).join("")}</div>`;
+  },
+  bars(data) {
+    if (!data.length) return VISTAS.table(data);
+    const max = Math.max(...data.map(d => d.play_count));
+    return `<div class="barras" role="img" aria-label="Reproducciones por día">${data.map(d => `
+      <div class="barra"><b>${d.play_count}</b><i style="height:${(d.play_count / max) * 100}%"></i>
+      <span>${esc(fechaBonita(d.play_date).replace(/ de \d{4}|\s\d{4}/, ""))}</span></div>`).join("")}</div>`;
+  },
+  profile(a) {
+    if (!a) return VISTAS.ficha(a);
+    return `<div class="perfil"><span class="oyentes"><b>${valor("n", a.monthly_listeners)}</b> oyentes mensuales</span>
+      <h3>${esc(a.name)}</h3><p>${esc(a.biography)}</p>
+      <div class="redes">${(a.social_links || []).map(u =>
+        `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace("www.", ""))}</a>`).join("")}</div></div>`;
+  },
+  playlist(p) {
+    if (!p) return VISTAS.ficha(p);
+    return `<p class="vacio" style="padding-top:8px">${esc(p.description)} · ${p.is_public ? "Pública" : "Privada"} · ${p.tracks.length} canciones</p>
+      ${VISTAS.table(p.tracks.map(({ title, artist_name, date_added }) => ({ title, artist_name, date_added })))}`;
+  },
+  covers(data) {
+    if (!data.length) return VISTAS.table(data);
+    return `<div class="portadas">${data.map(d => `<div class="disco">
+      <div class="arte" style="${arte(d.title)}">${esc(d.title)}</div>
+      <b>${esc(d.title)}</b><span>${esc([d.album_type, d.artist_name, valor("release_date", d.release_date)].filter(Boolean).join(" · "))}</span></div>`).join("")}</div>`;
+  },
+  path(r) {
+    if (!r.ruta.length) return `<p class="vacio">Estos artistas no están conectados por colaboraciones. Prueba con otro par.</p>`;
+    return `<p class="saltos">${r.saltos} ${r.saltos === 1 ? "salto" : "saltos"} de distancia</p><div class="ruta">${r.ruta.map((a, i) => `
+      ${i ? '<span class="enlace" aria-hidden="true"></span>' : ""}
+      <div class="nodo"><div class="avatar" style="background:hsl(${matiz(a.artist_name)} 80% 70%)">${esc(iniciales(a.artist_name))}</div><b>${esc(a.artist_name)}</b></div>`).join("")}</div>`;
+  },
+  concerts(data) {
+    if (!data.length) return `<p class="vacio">No hay conciertos próximos de tus artistas en esa zona. Prueba con un radio más grande.</p>`;
+    return `<div class="boletos">${data.map(c => {
+      const d = new Date(c.concert_date);
+      return `<div class="boleto"><div class="fecha"><b>${d.getUTCDate()}</b><span>${d.toLocaleString("es-MX", { month: "short", year: "numeric", timeZone: "UTC" })}</span></div>
+        <div><h4>${esc(c.concert_name)}</h4><p>${esc(c.artist_name)} · ${esc(c.country)}</p></div>
+        <div class="precio">$${c.price.toLocaleString("es-MX")}</div></div>`;
+    }).join("")}</div>`;
+  },
+};
+
+/* ---------- navegación ---------- */
+function pintarMenu(f = "") {
+  const q = f.trim().toLowerCase();
+  $("#menu").innerHTML = Object.entries(GRUPOS).map(([db, g]) => {
+    const items = consultas.filter(c => c.db === db && c.name.toLowerCase().includes(q));
+    if (!items.length) return "";
+    return `<section class="grupo" data-db="${db}"><h2>${g.titulo} <small>${g.base}</small></h2><ul>
+      ${items.map(c => `<li><button class="item" data-id="${c.id}" aria-current="${actual?.id === c.id}">
+        <span class="mini">${c.id % 8 + 1}</span><span>${esc(c.name)}</span></button></li>`).join("")}</ul></section>`;
+  }).join("");
+}
+
+function inicio() {
+  actual = null; pintarMenu($("#filtro").value);
+  const main = $("#main"); main.dataset.db = "cassandra";
+  const h = new Date().getHours();
+  const saludo = h < 12 ? "Buenos días" : h < 19 ? "Buenas tardes" : "Buenas noches";
+  const destacadas = [7, 18, 23, 9, 16, 4].map(i => consultas[i]).filter(Boolean);
+  main.innerHTML = `<div class="hero" style="padding-bottom:12px"><h1 class="saludo">${saludo}</h1>
+    <div class="atajos">${destacadas.map(c => `<button class="atajo" data-id="${c.id}" data-db="${c.db}">
+      <span class="mini">${ONDA}</span>${esc(c.name)}</button>`).join("")}</div></div>
+    <div class="contenido">${Object.entries(GRUPOS).map(([db, g]) => `<div class="seccion" style="margin-bottom:28px">
+      <h3>${g.titulo}</h3><p>${g.texto} Ocho consultas sobre ${g.base}.</p></div>`).join("")}</div>`;
+  main.scrollTop = 0;
+}
+
+function abrir(id) {
+  actual = consultas[id]; pintarMenu($("#filtro").value);
+  const g = GRUPOS[actual.db], main = $("#main");
+  main.dataset.db = actual.db;
+  const barras = Array.from({ length: 40 }, (_, i) => {
+    const alto = 20 + 70 * Math.abs(Math.sin(i * 0.55 + id)) * (0.5 + 0.5 * Math.abs(Math.cos(i * 0.21)));
+    return `<rect x="${i * 25}" y="${100 - alto}" width="14" height="${alto}" rx="7" style="--i:${i}"/>`;
+  }).join("");
+  main.innerHTML = `<div class="hero">
+      <svg class="ola" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">${barras}</svg>
+      <div class="tipo">${g.titulo} · ${g.base}</div>
+      <h1>${esc(actual.name)}</h1>
+      <form class="controles" id="form">
+        <button class="play" type="submit" aria-label="Ejecutar consulta">
+          <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>
+        </button>
+        ${actual.params.map(p => `<label class="campo">${esc(p.label)}
+          <input name="${p.name}" value="${esc(p.default)}" ${p.type === "date" ? 'type="date"' : ""} class="${String(p.default).length > 12 ? "ancho" : ""}"></label>`).join("")}
+      </form></div>
+    <div class="contenido" id="res"><p class="vacio">Dale play para ver los resultados. Los valores ya vienen con los filtros del reporte; cámbialos si quieres probar otros.</p></div>`;
+  $("#form").addEventListener("submit", e => { e.preventDefault(); correr(); });
+  main.scrollTop = 0;
+}
+
+async function correr() {
+  const c = actual, valores = Object.fromEntries(new FormData($("#form")));
+  const pie = $("#pie"); pie.dataset.db = c.db;
+  document.body.classList.add("sonando");
+  $("#pieTitulo").textContent = c.name; $("#pieEstado").textContent = "Consultando…";
+  try {
+    const r = await fetch(`/api/consultas/${c.id}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(valores) });
+    const j = await r.json();
+    if (actual !== c) return;
+    if (!r.ok) throw new Error(j.error);
+    $("#res").innerHTML = (VISTAS[c.view] ?? VISTAS.table)(j.data);
+    const n = Array.isArray(j.data) ? j.data.length : j.data?.ruta ? j.data.ruta.length : j.data ? 1 : 0;
+    $("#pieEstado").textContent = `${n} ${n === 1 ? "resultado" : "resultados"} en ${j.ms} ms desde ${GRUPOS[c.db].base}`;
+  } catch (e) {
+    $("#res").innerHTML = `<p class="error">${esc(e.message)}</p>`;
+    $("#pieEstado").textContent = "La consulta falló";
+  } finally {
+    setTimeout(() => document.body.classList.remove("sonando"), 700);
+  }
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-id]");
+  if (b) abrir(+b.dataset.id);
+});
+$("#irInicio").addEventListener("click", inicio);
+$("#filtro").addEventListener("input", e => pintarMenu(e.target.value));
+
+fetch("/api/consultas").then(r => r.json()).then(d => { consultas = d; inicio(); });
+</script>
+</body>
+</html>
